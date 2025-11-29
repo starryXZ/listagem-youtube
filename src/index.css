@@ -1,0 +1,144 @@
+@import url(reset.css);
+
+html, body {
+    background-color: #F9F9F9;
+}
+
+
+header {
+    background-color: rgb(255, 255, 255);
+    width: 100vw;
+    height: 56px;
+    position: fixed;
+    top: 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+#left, #center, #right {
+    display: flex;
+    align-items: center;
+}
+
+#left {
+    flex: 1;
+}
+
+#center {
+    flex: 2;
+    display: inline-flex;
+    justify-content: center;
+}
+
+#right {
+    flex: 1;
+    justify-content: flex-end;
+    margin-right: 28px;
+    gap: 24px;
+}
+
+header .medium_margin-top{
+    margin: 18px;
+}
+header form{
+    display: flex;
+    align-items: center;
+    height: 40px;
+    margin: 0 8px;
+    padding: 0 4px;
+    flex: 1;
+    max-width: 640px;
+}
+
+header form input {
+    height: 100%;
+    padding: 0 16px;
+    border: 1px solid #ccc;
+    border-radius: 40px 0 0 40px;
+    border-right: none;
+    width: 100%;
+    font-size: 16px;
+    outline: none;
+}
+
+header form input:focus {
+    border-color: #1c62b9;
+}
+
+header form button {
+    height: 100%;
+    width: 64px;
+    border: 1px solid #ccc;
+    border-radius: 0 40px 40px 0;
+    background-color: #f8f8f8;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+header form button:hover {
+    background-color: #f0f0f0;
+}
+
+header .icon_menu{
+    margin: 16px;
+}
+
+header .profile{
+    width: 32px;
+    height: 32px;
+}
+
+main.container_main {
+    margin-top: 56px;
+    padding: 16px;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+    grid-template-rows: minmax(auto, 300px);
+    gap: 14px;
+    width: 100%;
+    background-color: #F9F9F9;
+}
+main.container_main .item {
+    margin: 16px;
+    display: flex;
+    flex-direction: column;
+}
+
+main.container_main .item .item_info{
+    display: flex;
+    margin-top: 8px;
+    gap: 8px;
+    align-items: center;
+}
+main.container_main .item .profile{
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+
+}
+main.container_main .item .statistics{
+    margin-left: 50px;
+}
+
+.container_body {
+    display: flex;
+    background-color: #ffffff;
+}
+
+nav.sidebar {
+    margin-top: 56px;
+    width: 240px;
+    height: 100vh;
+    left: 0;
+    background-color: #ffffff;
+    padding: 16px;
+    padding-left: 24px;
+}
+nav.sidebar .item_sidebar {
+    display: flex;
+    margin-bottom: 22px;
+    gap: 22px;
+}
